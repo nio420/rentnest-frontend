@@ -294,19 +294,11 @@ Fully responsive for:
 
 # 👨‍💻 Developer
 
-**Naimul Islam Omit**
+## Author
 
-Portfolio:
+**Naimul Islam Omit**, Full Stack Developer
 
-> https://naimul-islam.vercel.app/
-
-GitHub:
-
-> https://github.com/nio420
-
-Email:
-
-> naimulislamomit2022@gmail.com
+[Portfolio](https://naimulislamomit.com) | [LinkedIn](https://www.linkedin.com/in/md-naimul-islam-omit-b521011a1/) | [Email](mailto:naimulislamomit548@gmail.com)
 
 ---
 
